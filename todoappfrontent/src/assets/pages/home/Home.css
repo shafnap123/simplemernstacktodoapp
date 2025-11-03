@@ -1,0 +1,160 @@
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(135deg, #89f7fe, #66a6ff);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+main {
+  width: 100%;
+  max-width: 500px;
+  background: #ffffffd9;
+  backdrop-filter: blur(8px);
+  border-radius: 20px;
+  padding: 30px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+.taskmanager h1 {
+  text-align: center;
+  font-size: 2rem;
+  color: #333;
+  margin-bottom: 20px;
+  letter-spacing: 1px;
+}
+
+
+.input-btn-wrapper {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 25px;
+}
+
+.input-btn-wrapper input {
+  flex: 1;
+  padding: 12px 15px;
+  font-size: 1rem;
+  border: 2px solid #007bff;
+  border-radius: 10px;
+  outline: none;
+  transition: 0.3s ease;
+}
+
+.input-btn-wrapper input:focus {
+  border-color: #00c6ff;
+  box-shadow: 0 0 10px #00c6ff;
+}
+
+.input-btn-wrapper button {
+  background: linear-gradient(45deg, #007bff, #00c6ff);
+  color: white;
+  border: none;
+  padding: 12px 18px;
+  border-radius: 10px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 8px rgba(0, 123, 255, 0.4);
+}
+
+.input-btn-wrapper button:hover {
+  transform: scale(1.05);
+  box-shadow: 0 6px 12px rgba(0, 123, 255, 0.5);
+}
+
+
+.tasks {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.task-item {
+  background: #f9f9ff;
+  border: 2px solid #e0e0e0;
+  border-radius: 12px;
+  padding: 12px 15px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: 0.3s ease;
+}
+
+.task-item:hover {
+  background: #eef6ff;
+  box-shadow: 0 2px 10px rgba(0, 123, 255, 0.2);
+}
+
+
+.task-item input[type="text"] {
+  border: none;
+  background: transparent;
+  font-size: 1rem;
+  color: #333;
+  width: 70%;
+  outline: none;
+}
+
+
+.icon {
+  display: flex;
+  gap: 10px;
+}
+
+.icon svg {
+  font-size: 1.2rem;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.icon .edit {
+  color: #007bff;
+}
+
+.icon .delete {
+  color: #ff4b5c;
+}
+
+.icon svg:hover {
+  transform: scale(1.2);
+  opacity: 0.8;
+}
+
+.icon svg:nth-child(1):hover {
+  color: #0099ff;
+}
+
+.icon svg:nth-child(2):hover {
+  color: #ff1e2d;
+}
+
+@media (max-width: 600px) {
+  main {
+    width: 90%;
+    padding: 20px;
+  }
+
+  .taskmanager h1 {
+    font-size: 1.6rem;
+  }
+
+  .input-btn-wrapper input {
+    font-size: 0.9rem;
+    padding: 10px;
+  }
+
+  .input-btn-wrapper button {
+    font-size: 0.9rem;
+    padding: 10px 14px;
+  }
+}
+
+
+
